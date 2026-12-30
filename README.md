@@ -21,7 +21,7 @@ Originally developed as a single-arm pick-and-place simulator, SimVLA has evolve
 
 The project uses simulated Franka Panda robotic arms within a PyBullet physics environment.
 
-### Core Research Objective
+ Core Research Objective
 
 Bridge the gap between human intent, machine intelligence, and autonomous robotic action.
 
