@@ -68,7 +68,6 @@ Bridge the gap between human intent, machine intelligence, and autonomous roboti
 | Learned Routing | Uses trained classification policies for supported routing decisions |
 | Benchmarking | Evaluates execution performance, reliability and scheduling policies |
 
----
 
 ## System Architecture
 
