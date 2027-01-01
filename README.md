@@ -49,7 +49,7 @@ Bridge the gap between human intent, machine intelligence, and autonomous roboti
 
 ---
 
-## What SimVLA Can Do
+ What SimVLA Can Do
 
 | Capability | Description |
 |---|---|
