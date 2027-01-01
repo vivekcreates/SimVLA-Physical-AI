@@ -13,7 +13,7 @@
 
 ---
 
-## Overview
+Overview
 
 SimVLA is a simulation-based Physical AI and robotics research project designed to explore how intelligent robotic systems can interpret human instructions, perceive their environment, plan actions, coordinate multiple robots, execute manipulation tasks, recover from failures, and independently verify execution outcomes.
 
